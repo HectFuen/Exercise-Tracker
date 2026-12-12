@@ -1,0 +1,142 @@
+#root {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+header {
+  background-color: #183344;
+  color: #fafbfc;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px 12px 0 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: #176b68;
+  padding: 15px;
+}
+
+nav a {
+  color: #fafbfc;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 8px 20px;
+  border-radius: 5px;
+}
+
+nav a:hover {
+  background-color: #125653;
+}
+
+main {
+  background-color: #fafbfc;
+  padding: 30px;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 4px 12px #00000015;
+}
+
+h2 {
+  color: #183344;
+  margin-top: 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 25px 0;
+}
+
+th {
+  background-color: #183344;
+  color: #fafbfc;
+}
+
+tr th, tr td {
+  border: 1px solid #d5dfe3;
+  padding: 12px;
+  text-align: center;
+}
+
+tr:nth-child(even) {
+  background-color: #edf4f4;
+}
+
+tr:hover td {
+  background-color: #dcebea;
+}
+
+td svg:hover {
+  color: #c0392b;
+}
+
+fieldset {
+  border: 1px solid #c5d3d9;
+  border-radius: 8px;
+  padding: 25px;
+}
+
+legend {
+  font-weight: bold;
+  color: #183344;
+}
+
+label {
+  display: block;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+input, select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #b5c5cc;
+  border-radius: 5px;
+  background-color: #fafbfc;
+  color: #243447;
+}
+
+button {
+  background-color: #176b68;
+  color: #fafbfc;
+  border: none;
+  border-radius: 5px;
+  padding: 12px 24px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #125653;
+}
+
+footer {
+  text-align: center;
+  color: #647580;
+  padding: 20px;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f0f4f5;
+  color: #243447;
+  margin: 0;
+  padding: 0;
+}
+
+tr td {
+  color: #243447;
+}
